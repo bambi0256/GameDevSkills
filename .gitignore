@@ -1,0 +1,17 @@
+# 로컬 전용: 계정·연결 정보, API 키, 시장 조사 자료. 틀은 local.example/
+/local/
+*.env
+!/local.example/secrets.env
+
+# OS·편집기·임시 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.tmp
+.claude/settings.local.json
+/.worktrees/
+
+# Python 캐시
+__pycache__/
